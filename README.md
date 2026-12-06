@@ -1,5 +1,5 @@
 
-# Kepuasan Berbelanja di E-Commerce pada Mahasiswa Fakultas Teknik
+## Kepuasan Berbelanja di E-Commerce pada Mahasiswa Fakultas Teknik
 
 Repositori ini berisi data, kuesioner, dan kode analisis untuk tugas *Project Based Learning* (PBL) mata kuliah Statistika. Tujuan proyek ini adalah melihat seberapa puas mahasiswa Fakultas Teknik berbelanja di *e-commerce* serta faktor apa saja yang paling memengaruhinya.
 
@@ -47,10 +47,6 @@ $$\widehat{\mathrm{Total\_Y}} = 0.0596 + 0.2231\,\mathrm{Total\_X1} + 0.2306\,\m
 - **Peringkat Faktor Penentu Kepuasan Berbelanja (Beta)** (`hasil/peringkat_faktor_beta.png`):
   ![Peringkat Faktor Penentu Kepuasan Berbelanja](hasil/peringkat_faktor_beta.png)
   *Keterangan:* Mengurutkan kekuatan pengaruh relatif berdasarkan koefisien terstandarisasi (`Beta`) pada regresi OLS (`n = 57, α = 0,05`): `#1 Harga & Promo (X1)` (`0,317`, `p = 0,003`), `#2 Kualitas Produk (X3)` (`0,310`, `p = 0,011`), dan `#3 Kecepatan Pengiriman (X2)` (`0,300`, `p = 0,016`).
-
-- **QR Code Akses Data & Kode** (`hasil/qr_github_sakihf.png`):
-  ![QR Code GitHub SakihF](qr.png)
-  *Keterangan:* Kode QR *"SCAN DATA & KODE — GitHub • SakihF"* untuk membuka repositori GitHub proyek secara langsung.
 
 ## Cara Menjalankan Kode Analisis
 
