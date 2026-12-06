@@ -1,0 +1,120 @@
+Dataset: Data_Bersih.csv (n = 57, missing = 0)
+
+[Profil Angkatan]
+           n  persen
+Angkatan            
+2026      50   87.72
+2025       5    8.77
+2024       1    1.75
+2023       1    1.75 
+
+[Statistik Deskriptif (Skala 1-3)]
+     mean    std    min  max
+X1  2.731  0.456  1.000  3.0
+X2  2.532  0.417  1.667  3.0
+X3  2.522  0.454  1.500  3.0
+Y   2.649  0.481  1.000  3.0 
+
+[Matriks Korelasi Pearson]
+       X1     X2     X3      Y
+X1  1.000  0.411  0.360  0.552
+X2  0.411  1.000  0.613  0.620
+X3  0.360  0.613  1.000  0.608
+Y   0.552  0.620  0.608  1.000 
+
+[Validitas Pearson | r_tabel (df=55, alpha=0.05) = 0.261]
+Variabel Item  r_hitung  r_terkoreksi   p Status
+      X1 X1_1     0.853         0.657 0.0  Valid
+      X1 X1_2     0.923         0.797 0.0  Valid
+      X1 X1_3     0.825         0.657 0.0  Valid
+      X2 X2_1     0.729         0.410 0.0  Valid
+      X2 X2_2     0.862         0.659 0.0  Valid
+      X2 X2_3     0.785         0.502 0.0  Valid
+      X3 X3_1     0.783         0.601 0.0  Valid
+      X3 X3_2     0.792         0.603 0.0  Valid
+      X3 X3_3     0.739         0.549 0.0  Valid
+      X3 X3_4     0.869         0.746 0.0  Valid
+       Y   Y1     0.931         0.733 0.0  Valid
+       Y   Y2     0.931         0.733 0.0  Valid 
+
+[Reliabilitas Cronbach's Alpha]
+X1: 0.834
+X2: 0.702
+X3: 0.807
+Y: 0.846 (r_antar_butir=0.733, Spearman-Brown=0.846)
+Total 12 butir: 0.887
+
+[Ringkasan Regresi OLS]
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                      Y   R-squared:                       0.549
+Model:                            OLS   Adj. R-squared:                  0.524
+Method:                 Least Squares   F-statistic:                     21.53
+Date:                Sun, 06 Dec 2026   Prob (F-statistic):           2.98e-09
+Time:                        09:36:25   Log-Likelihood:                -16.003
+No. Observations:                  57   AIC:                             40.01
+Df Residuals:                      53   BIC:                             48.18
+Df Model:                           3                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const          0.0298      0.331      0.090      0.929      -0.634       0.694
+X1             0.3346      0.108      3.098      0.003       0.118       0.551
+X2             0.3459      0.139      2.480      0.016       0.066       0.626
+X3             0.3289      0.125      2.626      0.011       0.078       0.580
+==============================================================================
+Omnibus:                        0.436   Durbin-Watson:                   2.042
+Prob(Omnibus):                  0.804   Jarque-Bera (JB):                0.522
+Skew:                           0.192   Prob(JB):                        0.770
+Kurtosis:                       2.732   Cond. No.                         35.8
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+Galat residual (s): 0.3323
+
+[Koefisien Parsial & Beta Terstandarisasi]
+            B      SE       t       p    Beta  CI_low  CI_high
+const  0.0298  0.3312  0.0900  0.9287     NaN -0.6344   0.6940
+X1     0.3346  0.1080  3.0984  0.0031  0.3170  0.1180   0.5512
+X2     0.3459  0.1395  2.4804  0.0163  0.2998  0.0662   0.6257
+X3     0.3289  0.1252  2.6263  0.0113  0.3101  0.0777   0.5802 
+
+[Tabel ANOVA]
+   df_resid        ssr  df_diff   ss_diff          F        Pr(>F)
+0      56.0  12.982456      0.0       NaN        NaN           NaN
+1      53.0   5.851337      3.0  7.131119  21.530654  2.983279e-09 
+
+[Pemeriksaan 5 Asumsi Klasik (alpha = 0.05)]
+1. Linearitas (RESET)         : F = 0.7230, p = 0.4902
+2. Normalitas (Shapiro-Wilk)  : W = 0.9762, p = 0.3202
+3. Homoskedastisitas (BP)     : LM = 13.1942, p = 0.0042
+   Robust SE (HC3) p-values   : {'X1': np.float64(0.0962), 'X2': np.float64(0.0677), 'X3': np.float64(0.0468)}
+4. Autokorelasi (DW / BG)     : DW = 2.0421 | LM = 0.0676, p = 0.7949
+5. Multikolinearitas (VIF)    :
+Variabel    VIF  Tolerance
+      X1 1.2309     0.8124
+      X2 1.7174     0.5823
+      X3 1.6390     0.6101 
+
+[Outlier & Jarak Cook | Ambang 4/n = 0.0702 | Terdeteksi = 6]
+    r_student  leverage  cooks_d
+3     -1.9809    0.0818   0.0828
+6      2.8356    0.2043   0.4557
+9     -2.0485    0.3085   0.4413
+18     1.9892    0.0810   0.0825
+26     1.7137    0.1905   0.1666
+48     1.5892    0.2040   0.1573 
+
+[Uji Ketahanan | Straight-lining = 10 dari 57 responden]
+R2 penuh = 0.5493 | R2 tanpa seragam (n=47) = 0.4645
+       B_full  p_full  B_tanpa_seragam  p_tanpa_seragam
+const  0.0298  0.9287          -0.0038           0.9932
+X1     0.3346  0.0031           0.3286           0.0117
+X2     0.3459  0.0163           0.3602           0.0294
+X3     0.3289  0.0113           0.3394           0.0210 
+
+[Evaluasi Prediksi (Train-Test 80:20)]
+Data penuh (n=57)   : {'RMSE': 0.3204, 'MAE': 0.2481, 'R2': 0.5493}
+Data uji (n=12)     : {'RMSE': 0.3787, 'MAE': 0.3158, 'R2': 0.3693}
