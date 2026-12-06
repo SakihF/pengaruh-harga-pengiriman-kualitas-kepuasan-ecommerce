@@ -30,7 +30,7 @@ $$\widehat{\mathrm{Total\_Y}} = 0.0596 + 0.2231\,\mathrm{Total\_X1} + 0.2306\,\m
 
 - **Catatan kualitas model & keterbatasan:** Sisa galat (selisih nilai asli dan prediksi) terdistribusi normal (Shapiro-Wilk $p = 0.3202$, Jarque-Bera $p = 0.7702$), tidak menunjukkan autokorelasi kuat ($\mathrm{DW} = 2.0421$), dan antarvariabel bebas tidak saling tumpang tindih berlebihan ($\mathrm{VIF} \le 1.72$). Namun, ada indikasi penyebaran galat yang tidak merata (*heteroskedastisitas*, Breusch-Pagan $p = 0.0042$), jumlah responden didominasi angkatan 2026, dan hubungan statistik pada survei tidak otomatis membuktikan sebab-akibat mutlak.
 
-## Visualisasi & Keterangan Gambar
+## Visualisasi
 
 - **Ringkasan Sampel & Skor Rata-Rata Variabel** (`hasil/ringkasan_sampel_skor.png`):
   ![Ringkasan Sampel & Skor Rata-Rata Variabel](5.jpeg)
@@ -48,14 +48,3 @@ $$\widehat{\mathrm{Total\_Y}} = 0.0596 + 0.2231\,\mathrm{Total\_X1} + 0.2306\,\m
   ![Peringkat Faktor Penentu Kepuasan Berbelanja](4.jpeg)
   *Keterangan:* Mengurutkan kekuatan pengaruh relatif berdasarkan koefisien terstandarisasi (`Beta`) pada regresi OLS (`n = 57, α = 0,05`): `#1 Harga & Promo (X1)` (`0,317`, `p = 0,003`), `#2 Kualitas Produk (X3)` (`0,310`, `p = 0,011`), dan `#3 Kecepatan Pengiriman (X2)` (`0,300`, `p = 0,016`).
 
-## Cara Menjalankan Kode Analisis
-
-1. Pastikan **Python 3** sudah terpasang di komputer kamu.
-2. Pasang *library* yang dibutuhkan dari `requirements.txt` (seperti `pandas`, `numpy`, `statsmodels`, `scipy`, dan `matplotlib`).
-3. Jalankan skrip analisis yang ada di folder `code/` sambil memastikan path file di `data/` sudah sesuai.
-
-## Publikasi Poster Infografis
-
-- **Repositori GitHub:** `https://github.com/SakihF/pengaruh-harga-pengiriman-kualitas-kepuasan-ecommerce`
-- **Instagram:** Poster infografis berukuran **1080 × 1350 px** (rasio **4:5**, 1 lembar) diunggah dengan fitur **Kolaborasi** ke akun **`@infograteknik`**.
-```[cite: 12, 13, 14, 15, 16, 17]
