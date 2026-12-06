@@ -15,11 +15,14 @@ Repositori ini berisi material analisis untuk tugas *Project Based Learning* (PB
 - **Y — Kepuasan Berbelanja** (`Y1`–`Y2`, 2 item, skala 1–3)
 
 ## 📊 Ringkasan Hasil Utama (OLS, $n = 57$)
+
 - **Persamaan regresi (skor total):**
-  $$\widehat{\text{Total\_Y}} = 0{,}0596 + 0{,}2231\,\text{Total\_X1} + 0{,}2306\,\text{Total\_X2} + 0{,}1645\,\text{Total\_X3}$$
-- **Kebaikan model:** $R^2 = 0{,}549$ (*Adjusted* $R^2 = 0{,}524$), uji $F = 21{,}53$ ($p = 2{,}98 \times 10^{-9}$).
-- **Uji parsial ($t$):** `Total_X1` ($p = 0{,}003$), `Total_X2` ($p = 0{,}016$), dan `Total_X3` ($p = 0{,}011$) seluruhnya berpengaruh positif signifikan terhadap `Total_Y`.
-- **Asumsi klasik:** Residual berdistribusi normal (Shapiro-Wilk $p = 0{,}3202$; Jarque-Bera $p = 0{,}7702$), bebas autokorelasi kuat ($\text{DW} = 2{,}0421$), dan multikolinearitas rendah ($\text{VIF} \le 1{,}72$), namun terdeteksi gejala heteroskedastisitas (Breusch-Pagan $p = 0{,}0042$).
+
+$$\widehat{\mathrm{Total\_Y}} = 0.0596 + 0.2231\,\mathrm{Total\_X1} + 0.2306\,\mathrm{Total\_X2} + 0.1645\,\mathrm{Total\_X3}$$
+
+- **Kebaikan model:** $R^2 = 0.549$ (*Adjusted* $R^2 = 0.524$), uji $F = 21.53$ ($p = 2.98 \times 10^{-9}$).
+- **Uji parsial ($t$):** `Total_X1` ($p = 0.003$), `Total_X2` ($p = 0.016$), dan `Total_X3` ($p = 0.011$) seluruhnya berpengaruh positif signifikan terhadap `Total_Y`.
+- **Asumsi klasik:** Residual berdistribusi normal (Shapiro-Wilk $p = 0.3202$; Jarque-Bera $p = 0.7702$), bebas autokorelasi kuat ($\mathrm{DW} = 2.0421$), dan multikolinearitas rendah ($\mathrm{VIF} \le 1.72$), namun terdeteksi gejala heteroskedastisitas (Breusch-Pagan $p = 0.0042$).
 
 ## 🚀 Cara Menjalankan Analisis
 1. Pastikan Python 3 terinstal beserta paket `pandas`, `numpy`, `statsmodels`, `scipy`, dan `matplotlib`.
