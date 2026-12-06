@@ -33,19 +33,19 @@ $$\widehat{\mathrm{Total\_Y}} = 0.0596 + 0.2231\,\mathrm{Total\_X1} + 0.2306\,\m
 ## Visualisasi & Keterangan Gambar
 
 - **Ringkasan Sampel & Skor Rata-Rata Variabel** (`hasil/ringkasan_sampel_skor.png`):
-  ![Ringkasan Sampel & Skor Rata-Rata Variabel](hasil/ringkasan_sampel_skor.png)
+  ![Ringkasan Sampel & Skor Rata-Rata Variabel](5.jpeg)
   *Keterangan:* Menunjukkan profil 57 responden mahasiswa Fakultas Teknik Untirta yang didominasi angkatan 2026 (50 orang atau 87,72%, diikuti angkatan 2025 sebanyak 5 orang / 8,77%, angkatan 2024 sebanyak 1 orang / 1,75%, dan angkatan 2023 sebanyak 1 orang / 1,75%) serta rata-rata skor pada skala 1–3 (`1 = Sangat Tidak Setuju`, `2 = Netral/Cukup`, `3 = Sangat Setuju`): Harga & Promo (`X1`) sebesar `2,73` (`SD = 0,46`), Kepuasan Berbelanja (`Y`) sebesar `2,65` (`SD = 0,48`), Kecepatan Pengiriman (`X2`) sebesar `2,53` (`SD = 0,42`), dan Kualitas Produk (`X3`) sebesar `2,52` (`SD = 0,45`).
 
 - **Daya Jelaskan Model Regresi ($R^2$)** (`hasil/daya_jelaskan_r2.png`):
-  ![Daya Jelaskan Model Regresi](hasil/daya_jelaskan_r2.png)
+  ![Daya Jelaskan Model Regresi](2.jpeg)
   *Keterangan:* Memperlihatkan bahwa 54,9% variasi kepuasan berbelanja (`R² = 0,549`) dijelaskan oleh Harga, Kualitas, dan Pengiriman secara simultan (`F(3, 53) = 21,53; p < 0,001`), sedangkan 45,1% sisanya berasal dari faktor lain di luar model (seperti UI/UX dan keamanan).
 
 - **Koefisien Regresi (B) & Selang Kepercayaan 95%** (`hasil/koefisien_b_ci95.png`):
-  ![Koefisien Regresi (B) & Selang Kepercayaan 95%](hasil/koefisien_b_ci95.png)
+  ![Koefisien Regresi (B) & Selang Kepercayaan 95%](3.jpeg)
   *Keterangan:* Menampilkan estimasi koefisien regresi tak terstandarisasi dan selang kepercayaan 95% (skala 1–3) yang seluruhnya berada di kanan garis `0` (`F(3, 53) = 21,53; p < 0,001`): Harga & Promo (`X1`) `0,335 [0,118; 0,551]` (`p = 0,003`), Kualitas Produk (`X3`) `0,329 [0,078; 0,580]` (`p = 0,011`), dan Kecepatan Pengiriman (`X2`) `0,346 [0,066; 0,626]` (`p = 0,016`).
 
 - **Peringkat Faktor Penentu Kepuasan Berbelanja (Beta)** (`hasil/peringkat_faktor_beta.png`):
-  ![Peringkat Faktor Penentu Kepuasan Berbelanja](hasil/peringkat_faktor_beta.png)
+  ![Peringkat Faktor Penentu Kepuasan Berbelanja](4.jpeg)
   *Keterangan:* Mengurutkan kekuatan pengaruh relatif berdasarkan koefisien terstandarisasi (`Beta`) pada regresi OLS (`n = 57, α = 0,05`): `#1 Harga & Promo (X1)` (`0,317`, `p = 0,003`), `#2 Kualitas Produk (X3)` (`0,310`, `p = 0,011`), dan `#3 Kecepatan Pengiriman (X2)` (`0,300`, `p = 0,016`).
 
 ## Cara Menjalankan Kode Analisis
