@@ -1,4 +1,4 @@
-<img width="1080" height="1260" alt="WhatsApp Image 2026-12-06 at 11 40 23" src="https://github.com/user-attachments/assets/66fb1fac-44be-44b4-8ae3-f85e97b57464" />
+
 <img width="1600" height="874" alt="4" src="https://github.com/user-attachments/assets/408f7081-8f6b-413e-9746-0b8d84214617" />
 <img width="1600" height="893" alt="3" src="https://github.com/user-attachments/assets/b8cd7d70-ed29-4ebb-81d7-1e365fd94d89" />
 <img width="1600" height="1040" alt="2" src="https://github.com/user-attachments/assets/9591e103-ffc6-4c52-83b8-a1d5b1edc701" />
@@ -53,7 +53,7 @@ $$\widehat{\mathrm{Total\_Y}} = 0.0596 + 0.2231\,\mathrm{Total\_X1} + 0.2306\,\m
   *Keterangan:* Mengurutkan kekuatan pengaruh relatif berdasarkan koefisien terstandarisasi (`Beta`) pada regresi OLS (`n = 57, α = 0,05`): `#1 Harga & Promo (X1)` (`0,317`, `p = 0,003`), `#2 Kualitas Produk (X3)` (`0,310`, `p = 0,011`), dan `#3 Kecepatan Pengiriman (X2)` (`0,300`, `p = 0,016`).
 
 - **QR Code Akses Data & Kode** (`hasil/qr_github_sakihf.png`):
-  ![QR Code GitHub SakihF](hasil/qr_github_sakihf.png)
+  ![QR Code GitHub SakihF](<img width="1080" height="1260" alt="WhatsApp Image 2026-12-06 at 11 40 23" src="https://github.com/user-attachments/assets/66fb1fac-44be-44b4-8ae3-f85e97b57464" />)
   *Keterangan:* Kode QR *"SCAN DATA & KODE — GitHub • SakihF"* untuk membuka repositori GitHub proyek secara langsung.
 
 ## Cara Menjalankan Kode Analisis
